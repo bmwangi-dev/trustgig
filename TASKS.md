@@ -461,25 +461,25 @@ A task is complete when:
 
 ### Running Smart Contract Tests
 ```bash
-npm run contracts:test
+yarn contracts:test
 # Or directly: aiken check (in contracts/ directory)
 ```
 
 ### Deploying to Testnet
 ```bash
 # Ensure .env has BLOCKFROST_PROJECT_ID for preprod
-npm run contracts:deploy:testnet
+yarn contracts:deploy:testnet
 ```
 
 ### Generating Prisma Client
 ```bash
-npm run db:generate
-npm run db:push  # For development
+yarn db:generate
+yarn db:push  # For development
 ```
 
 ### Starting Development Server
 ```bash
-npm run dev
+yarn dev
 ```
 
 ---

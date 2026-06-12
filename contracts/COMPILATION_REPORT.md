@@ -637,8 +637,8 @@ The compilation produced:
 
 1. **Database Setup:**
    ```bash
-   npm run db:generate  # Generate Prisma client
-   npm run db:push      # Push schema to PostgreSQL
+   yarn db:generate  # Generate Prisma client
+   yarn db:push      # Push schema to PostgreSQL
    ```
 
 2. **SDK Implementation:**

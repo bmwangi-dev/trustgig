@@ -88,7 +88,7 @@ The repository maintains specific long-lived branches for different architectura
 
 ### 4.2 Smart Contracts (Aiken)
 - **Testing**: 100% test coverage for validators usually required.
-- **Types**: Ensure `contracts-sdk` is regenerated after any Validator change (`npm run contracts:build`).
+- **Types**: Ensure `contracts-sdk` is regenerated after any Validator change (`yarn contracts:build`).
 
 ### 4.3 Documentation
 - Update `README.md` for any new environment variables.
@@ -97,5 +97,5 @@ The repository maintains specific long-lived branches for different architectura
 ---
 
 ## 5. CI/CD Integration Points
-- **On Push to `feature/*`**: Run Linter (`npm run lint`) and Type Check (`npm run type-check`).
-- **On Push to `develop`**: Build App (`npm run build`) and Contract Tests (`npm run contracts:test`).
+- **On Push to `feature/*`**: Run Linter (`yarn lint`) and Type Check (`yarn type-check`).
+- **On Push to `develop`**: Build App (`yarn build`) and Contract Tests (`yarn contracts:test`).

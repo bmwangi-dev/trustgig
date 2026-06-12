@@ -37,7 +37,7 @@ async function fundWallet(address: string) {
 const address = process.argv[2];
 
 if (!address) {
-  console.error('Usage: npm run utils:fund-wallet <cardano-address>');
+  console.error('Usage: yarn utils:fund-wallet <cardano-address>');
   process.exit(1);
 }
 

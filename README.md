@@ -17,7 +17,8 @@ TrustGig is a monorepo project with the following structure:
 
 ## 🚀 Features
 
-- **Smart Contract Escrow** - Secure job payments with milestone-based releases
+- **Smart Contract Escrow** - Secure job paSearch
+yments with milestone-based releases
 - **Reputation System** - On-chain reputation tracking for artisans
 - **Dispute Resolution** - Mediator-based conflict resolution
 - **Credential Verification** - Artisan certification management
@@ -27,7 +28,7 @@ TrustGig is a monorepo project with the following structure:
 ## 📋 Prerequisites
 
 - Node.js >= 18.0.0
-- npm >= 9.0.0
+- Yarn >= 1.22.0
 - PostgreSQL database
 - [Aiken](https://aiken-lang.org/installation-instructions) for smart contract development
 - [Blockfrost](https://blockfrost.io) API key
@@ -42,7 +43,7 @@ TrustGig is a monorepo project with the following structure:
 
 2. **Install dependencies**
    ```bash
-   npm install
+   yarn install
    ```
 
 3. **Set up environment variables**
@@ -53,17 +54,17 @@ TrustGig is a monorepo project with the following structure:
 
 4. **Set up database**
    ```bash
-   npm run db:push
+yarn db:push
    ```
 
 5. **Compile smart contracts**
    ```bash
-   npm run contracts:build
+yarn contracts:build
    ```
 
 6. **Start development server**
    ```bash
-   npm run dev
+yarn dev
    ```
 
 ## 📦 Smart Contracts
@@ -79,13 +80,13 @@ TrustGig is a monorepo project with the following structure:
 ### Compile Contracts
 
 ```bash
-npm run contracts:build
+yarn contracts:build
 ```
 
 ### Deploy to Testnet
 
 ```bash
-npm run contracts:deploy:testnet
+yarn contracts:deploy:testnet
 ```
 
 ## 🗄️ Database
@@ -95,19 +96,19 @@ The project uses Prisma ORM with PostgreSQL.
 ### Generate Prisma Client
 
 ```bash
-npm run db:generate
+yarn db:generate
 ```
 
 ### Run Migrations
 
 ```bash
-npm run db:migrate
+yarn db:migrate
 ```
 
 ### Open Prisma Studio
 
 ```bash
-npm run db:studio
+yarn db:studio
 ```
 
 ## 🌐 Web Application
@@ -131,22 +132,22 @@ Built with Next.js 16, featuring:
 
 ```bash
 # Development
-npm run dev              # Start dev server
-npm run build            # Build for production
-npm run lint             # Run linter
-npm run type-check       # TypeScript type checking
+yarn dev              # Start dev server
+yarn build            # Build for production
+yarn lint             # Run linter
+yarn type-check       # TypeScript type checking
 
 # Smart Contracts
-npm run contracts:build  # Compile Aiken contracts
+yarn contracts:build  # Compile Aiken contracts
 
 # Database
-npm run db:generate      # Generate Prisma client
-npm run db:push          # Push schema to database
-npm run db:migrate       # Run migrations
-npm run db:studio        # Open Prisma Studio
+yarn db:generate      # Generate Prisma client
+yarn db:push          # Push schema to database
+yarn db:migrate       # Run migrations
+yarn db:studio        # Open Prisma Studio
 
 # Utilities
-npm run utils:generate-addresses  # Generate test wallet addresses
+yarn utils:generate-addresses  # Generate test wallet addresses
 ```
 
 ## 🧪 Testing
@@ -161,7 +162,7 @@ aiken check
 ### Integration Tests
 
 ```bash
-npm test
+yarn test
 ```
 
 ## 🚢 Deployment
@@ -171,7 +172,7 @@ npm test
 1. Fund your wallet with testnet ADA from the [faucet](https://docs.cardano.org/cardano-testnet/tools/faucet)
 2. Deploy contracts:
    ```bash
-   npm run contracts:deploy:testnet
+   yarn contracts:deploy:testnet
    ```
 
 ### Mainnet Deployment
@@ -180,7 +181,7 @@ npm test
 2. Update environment to mainnet
 3. Deploy contracts:
    ```bash
-   npm run contracts:deploy:mainnet
+   yarn contracts:deploy:mainnet
    ```
 
 ## 📚 Documentation
